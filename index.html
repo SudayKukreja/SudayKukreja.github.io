@@ -41,7 +41,7 @@
 <section id="projects" class="index">
   <h2>Projects</h2>
   <ol>
-    <li><a href="#pdb"><b>2027 Power Distribution Board</b><span>20-channel, 24V power board with electronic fusing for an electric race car</span></a></li>
+    <li><a href="#pdb"><b>2027 Power Distribution Board</b><span>20-channel, 24V, 700W power board with electronic fusing for an electric race car</span></a></li>
     <li><a href="#canable"><b>Triple CANable</b><span>USB-C adapter that reads three CAN buses at once</span></a></li>
     <li><a href="#car"><b>Analog Obstacle-Avoiding Car</b><span>A car that steers around obstacles with no microcontroller</span></a></li>
     <li><a href="#frc"><b>FRC Team 6897</b><span>Robot electrical system, swerve-drive code and AprilTag vision</span></a></li>
@@ -58,7 +58,7 @@
       <p class="sum">Feeds 24V to the race car's low-voltage loads and protects each one with electronic fusing instead of blade fuses.</p>
       <dl>
         <dt>My role</dt><dd>Co-developed a complete 20-channel layout, worked on sections of the final board, mapped the microcontroller pins, modeled turn-on and debugged hardware</dd>
-        <dt>Board</dt><dd>6 layers, 6 x 4 in, 20 channels, 500+ parts</dd>
+        <dt>Board</dt><dd>24V, 700W, 20 channels, 6 layers, 6 x 4 in, 500+ parts</dd>
         <dt>Key parts</dt><dd>STM32G474, LTC7004 gate drivers, NVMYS3D5N04C MOSFETs, INA241 amplifiers</dd>
         <dt>Status</dt><dd>In manufacturing and validation</dd>
       </dl>
@@ -74,6 +74,7 @@
         <li>Edited the microcontroller, connector, switching and input-sensing schematics</li>
         <li>Mapped the STM32G474 pins in CubeMX</li>
         <li>Modeled MOSFET turn-on into a large capacitive load in LTspice</li>
+        <li>Simulated the buck converters for the supply rails</li>
         <li>Laid out my own version of the single-channel test board</li>
         <li>Traced a dead channel to two bad solder joints</li>
       </ul>
@@ -93,7 +94,7 @@
     <h3>How one channel works</h3>
     <p>Each channel switches its load on the 24V side. A shunt and amplifier report the load current to the microcontroller, which turns the channel off if the current is too high for too long.</p>
     <div class="dia" tabindex="0"><svg viewBox="0 0 1000 400" role="img" aria-label="One power channel: 24 volts passes through a MOSFET and shunt to the load. The microcontroller drives the gate driver and reads current through an amplifier and filter."><defs><marker id="a-pw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pw-f"/></marker><marker id="a-sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="sg-f"/></marker></defs><path d="M150 84H258" class="pw" marker-end="url(#a-pw)"/><path d="M430 84H528" class="pw" marker-end="url(#a-pw)"/><path d="M660 84H838" class="pw" marker-end="url(#a-pw)"/><g class="bx "><rect x="0" y="50" width="150" height="68" rx="4"/><text x="75.0" y="81.0" text-anchor="middle" class="b">24V input</text><text x="75.0" y="101.0" text-anchor="middle">from the DC/DC</text></g><g class="bx hot"><rect x="260" y="50" width="170" height="68" rx="4"/><text x="345.0" y="81.0" text-anchor="middle" class="b">MOSFET</text><text x="345.0" y="101.0" text-anchor="middle">NVMYS3D5N04C</text></g><g class="bx "><rect x="530" y="50" width="130" height="68" rx="4"/><text x="595.0" y="81.0" text-anchor="middle" class="b">Shunt</text><text x="595.0" y="101.0" text-anchor="middle">8 to 140 mΩ</text></g><g class="bx "><rect x="840" y="50" width="160" height="68" rx="4"/><text x="920.0" y="81.0" text-anchor="middle" class="b">Load</text><text x="920.0" y="101.0" text-anchor="middle">one of 20</text></g><path d="M345 190V120" class="sg" marker-end="url(#a-sg)"/><path d="M595 118V188" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="260" y="190" width="170" height="68" rx="4"/><text x="345.0" y="221.0" text-anchor="middle" class="b">Gate driver</text><text x="345.0" y="241.0" text-anchor="middle">LTC7004</text></g><g class="bx "><rect x="520" y="190" width="150" height="68" rx="4"/><text x="595.0" y="221.0" text-anchor="middle" class="b">Amplifier</text><text x="595.0" y="241.0" text-anchor="middle">INA241, 10x</text></g><path d="M595 258V318" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="520" y="320" width="150" height="68" rx="4"/><text x="595.0" y="351.0" text-anchor="middle" class="b">RC filter</text><text x="595.0" y="371.0" text-anchor="middle">680 Ω, 47 nF</text></g><path d="M520 354H432" class="sg" marker-end="url(#a-sg)"/><g class="bx hot"><rect x="260" y="320" width="170" height="68" rx="4"/><text x="345.0" y="351.0" text-anchor="middle" class="b">STM32G474</text><text x="345.0" y="371.0" text-anchor="middle">turns channel on or off</text></g><path d="M345 320V260" class="sg" marker-end="url(#a-sg)"/><path d="M748 84V222" class="pw"/><g class="bx "><rect x="700" y="190" width="170" height="68" rx="4"/><text x="785.0" y="221.0" text-anchor="middle" class="b">Clamp diode</text><text x="785.0" y="241.0" text-anchor="middle">for inductive loads</text></g><text x="358" y="294">enable</text><text x="444" y="344">current</text></svg></div>
-    <p class="cap">Redrawn from the team's channel schematic. Shunt values run from 8 to 140 mΩ so small loads keep fine resolution, about 2 mA (calculated) on the lowest range.</p>
+    <p class="cap">Redrawn from the team's channel schematic. Shunt values run from 8 to 140 mΩ so small loads keep fine resolution, under 2 mA (calculated) on the lowest range.</p>
   </section>
 
   <section>
@@ -175,7 +176,7 @@
     <div class="two">
       <div>
         <p>The software adds up current squared over time, so a small overload is allowed for longer than a large one. The curve was shaped to trip faster than a MINI blade fuse.</p>
-        <p>A hard short is handled separately. The team's worst-case estimate for cutting it off is under 0.84 ms:</p>
+        <p>A hard short is handled separately. The team's worst-case estimate for cutting it off is under 0.84 ms, about 60% faster than the previous board:</p>
         <dl class="time"><dt>Software check</dt><dd>0.60 ms</dd><dt>Current sensing and filter</dt><dd>0.16 ms</dd><dt>MOSFET turn-off</dt><dd>0.07 ms</dd><dt>Gate driver delay</dt><dd>under 0.001 ms</dd></dl>
         <p class="cap">Calculated by the team for the first design review, not measured.</p>
       </div>
@@ -314,7 +315,7 @@
       <a class="shot" href="assets/astraea-rankings.webp"><img src="assets/astraea-rankings.webp" width="1600" height="855" loading="lazy" alt="Scouting app team rankings table with made-up sample teams"></a>
       <div><h3>Astraea Scouting App</h3><p class="meta">Python and Flask, 2025 - 2026</p>
       <p>Turns Team 6897's paper match scouting into team rankings, comparisons and predicted alliance scores. Match schedules come from The Blue Alliance API. A predicted score adds up each team's average points. Still used by the team at competitions.</p>
-      <p class="cap">Screenshot of the current app with made-up sample data.</p></div>
+      <p class="cap">Screenshot of the current app with made-up sample data. <a href="https://github.com/SudayKukreja/astraea-scouting-app" target="_blank" rel="noopener">View the code on GitHub</a></p></div>
     </article>
     <article class="noimg">
       <div><h3>Hallway-navigation robot</h3><p class="meta">ESP32-C6, Arduino and C++, 2025 - 2026</p>
