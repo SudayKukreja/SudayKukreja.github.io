@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suday Kukreja | Electrical Engineer</title>
+<meta name="description" content="EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0c0e">
+<meta property="og:title" content="Suday Kukreja | Electrical Engineer">
+<meta property="og:description" content="EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sudaykukreja.github.io/">
+<meta property="og:image" content="https://sudaykukreja.github.io/assets/pdb-top.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0c0e'/%3E%3Cpath d='M4 22h8l8-12h8' fill='none' stroke='%23ff5147' stroke-width='3.5'/%3E%3Ccircle cx='12' cy='22' r='3.5' fill='%23ff5147'/%3E%3Ccircle cx='20' cy='10' r='3.5' fill='%23ff5147'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="nav">
+  <a class="home" href="#top">Suday Kukreja</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a class="res" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="art" src="assets/hero-layout.webp" width="1600" height="811" alt="" fetchpriority="high">
+  <div class="intro">
+    <h1>SUDAY KUKREJA</h1>
+    <p class="role">Electrical Engineer</p>
+    <p class="line">EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.</p>
+    <p class="btns">
+      <a class="btn main" href="#projects">View Projects</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="card">
+    <div class="pic render"><img src="assets/pdb-top.webp" width="1437" height="1075" alt="Top side render of the 2027 Power Distribution Board"></div>
+    <div class="txt">
+      <h3>2027 Power Distribution Board</h3>
+      <p class="meta">Illini Electric Motorsports<br>Aug 2026 - Present</p>
+      <ul>
+        <li>24V, 700W, 6-layer, 20-channel power distribution board laid out in Altium</li>
+        <li>I<sup>2</sup>t electronic fusing with a worst-case short-circuit response under 0.84 ms</li>
+        <li>Modeled turn-on into a 6000 µF load in LTspice to estimate inrush and peak MOSFET dissipation</li>
+        <li>Traced a dead channel to an unsoldered enable pin and a weak capacitor joint</li>
+      </ul>
+      <button type="button" data-open="d-pdb" aria-label="Details and photos: 2027 Power Distribution Board">Details and photos</button>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="pic render whole"><img src="assets/canable.webp" width="723" height="1114" loading="lazy" alt="Render of the Triple CANable board with USB-C at the top"></div>
+    <div class="txt">
+      <h3>Triple CANable</h3>
+      <p class="meta">Circuit Design R&amp;D, Project Lead<br>Aug - Nov 2026</p>
+      <ul>
+        <li>3-channel CAN-FD to USB-C adapter so one laptop reads all three car CAN buses</li>
+        <li>Led component selection and schematics, then laid out the full 4-layer board myself</li>
+        <li>DRC clean and sent to fab</li>
+      </ul>
+      <button type="button" data-open="d-can" aria-label="Details and photos: Triple CANable">Details and photos</button>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="pic"><img src="assets/car.webp" width="1179" height="1544" loading="lazy" alt="Analog obstacle-avoiding car with a breadboard on top and ultrasonic sensors in front" style="object-position:50% 38%"></div>
+    <div class="txt">
+      <h3>Analog Obstacle-Avoiding Car</h3>
+      <p class="meta">ECE 110<br>Fall 2026</p>
+      <ul>
+        <li>Fully analog, no microcontroller</li>
+        <li>Each ultrasonic sensor stops the opposite motor so the car turns away within ~60 cm</li>
+        <li>17.6 s push-button stop timer within 7% of my hand calc</li>
+      </ul>
+      <button type="button" data-open="d-car" aria-label="Details and photos: Analog Obstacle-Avoiding Car">Details and photos</button>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="pic"><img src="assets/frc-robot.webp" width="948" height="1042" loading="lazy" alt="Team 6897 competition robot with red bumpers" style="object-position:50% 75%"></div>
+    <div class="txt">
+      <h3>FRC Team 6897</h3>
+      <p class="meta">Programming and Electrical Captain<br>Jun 2025 - May 2026</p>
+      <ul>
+        <li>Designed and wired the robot's whole electrical system</li>
+        <li>Led the rewrite of the swerve-drive code</li>
+        <li>Team climbed from 98th to 65th in New Jersey</li>
+      </ul>
+      <button type="button" data-open="d-frc" aria-label="Details and photos: FRC Team 6897">Details and photos</button>
+    </div>
+  </article>
+
+  <article class="card plain">
+    <div>
+      <h3>Astraea Scouting App</h3>
+      <p class="meta">2025 - 2026</p>
+    </div>
+    <ul>
+      <li>Python/Flask app turning match scouting data into team rankings, comparisons and predicted alliance scores</li>
+      <li>Uses The Blue Alliance API</li>
+      <li>Still used by the team at competitions</li>
+    </ul>
+  </article>
+</section>
+
+<section id="about" class="about">
+  <img src="assets/suday.webp" width="460" height="575" loading="lazy" alt="Suday Kukreja in a suit and tie">
+  <div>
+    <h2>About</h2>
+    <p>I'm an EE student at UIUC who wants a career in PCB and power hardware design. I spend most of my time on Illini Electric Motorsports.</p>
+    <p>Before UIUC, I was programming and electrical captain of my FIRST Robotics team in New Jersey.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <table>
+    <tr><th scope="row">Power &amp; Analog</th><td>buck converters, high-side MOSFET switching, gate drivers, current sensing, LTspice</td></tr>
+    <tr><th scope="row">PCB Design</th><td>Altium Designer, KiCad, schematic capture, 4- and 6-layer layout, DFM/DRC</td></tr>
+    <tr><th scope="row">Embedded &amp; Protocols</th><td>STM32 (CubeMX), CAN/CAN-FD, USB-C</td></tr>
+    <tr><th scope="row">Lab &amp; Test</th><td>oscilloscope, DC electronic load, function generator, board bring-up and debugging, SMD soldering</td></tr>
+    <tr><th scope="row">Software</th><td>Python (Flask), Java, Git</td></tr>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:sudaysk2@illinois.edu">sudaysk2@illinois.edu</a>
+  <p class="btns">
+    <a class="btn" href="https://www.linkedin.com/in/suday-kukreja-3a8a44379/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/SudayKukreja" target="_blank" rel="noopener">GitHub</a>
+  </p>
+</section>
+</main>
+
+<footer>© 2026 Suday Kukreja</footer>
+
+<dialog id="d-pdb" aria-labelledby="t-pdb">
+  <div class="bar"><h2 id="t-pdb">2027 Power Distribution Board</h2><button type="button" data-close>Close</button></div>
+  <div class="body">
+    <p class="meta">Illini Electric Motorsports, Aug 2026 - Present</p>
+    <ul>
+      <li>24V, 700W, 6-layer, 20-channel power distribution board laid out in Altium; each channel e-fused through a discrete high-side switch with its own current sensing</li>
+      <li>I<sup>2</sup>t electronic fusing with a worst-case short-circuit response under 0.84 ms</li>
+      <li>Modeled turn-on into a 6000 µF load in LTspice (LTC7004 gate driver + NVMYS3D5N04C MOSFET) to estimate inrush and peak MOSFET dissipation, after last year's integrated switches shut off on inverter inrush</li>
+      <li>Designed and simulated the 24V-to-8V and 3.3V bucks, then scope-tested them at 0.5-2.5 A; ceramic output caps cut 3.3V ripple from ~500 mV to 22-28 mV</li>
+      <li>Brought up the board and traced a dead channel to an unsoldered gate-driver enable pin and a weak bootstrap capacitor joint</li>
+      <li>Chose the STM32G474 (40 ADC inputs for 30+ sense signals) and pin-mapped all 95 signals</li>
+    </ul>
+    <div class="shots">
+      <figure><a href="assets/pdb-top.webp" target="_blank"><img src="assets/pdb-top.webp" width="1437" height="1075" loading="lazy" alt="Top side render of the board"></a><figcaption>Top: output channels around the STM32G474</figcaption></figure>
+      <figure><a href="assets/pdb-bottom.webp" target="_blank"><img src="assets/pdb-bottom.webp" width="941" height="656" loading="lazy" alt="Bottom side render of the board"></a><figcaption>Bottom: output connectors</figcaption></figure>
+      <figure class="wide"><a href="assets/pdb-ltspice-schematic.webp" target="_blank"><img src="assets/pdb-ltspice-schematic.webp" width="1350" height="380" loading="lazy" alt="LTspice schematic of one high-side switch channel"></a><figcaption>LTspice model: LTC7004 gate driver + NVMYS3D5N04C MOSFET into 6000 µF</figcaption></figure>
+      <figure class="wide"><a href="assets/pdb-ltspice-turn-on.webp" target="_blank"><img src="assets/pdb-ltspice-turn-on.webp" width="1600" height="338" loading="lazy" alt="LTspice waveforms of channel turn-on"></a><figcaption>Turn-on: the output ramps slowly, limiting inrush and MOSFET power</figcaption></figure>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="d-can" aria-labelledby="t-can">
+  <div class="bar"><h2 id="t-can">Triple CANable</h2><button type="button" data-close>Close</button></div>
+  <div class="body">
+    <p class="meta">Circuit Design R&amp;D, Project Lead, Aug - Nov 2026</p>
+    <ul>
+      <li>3-channel CAN-FD to USB-C adapter (STM32G484, 3x TCAN1044) so one laptop reads all three car CAN buses, replacing three single-channel boards</li>
+      <li>Led component selection and schematics, then laid out the full 4-layer, ~56 x 42 mm board myself; DRC clean and sent to fab</li>
+      <li>Bandwidth math: SLCAN needs ~11.3 Mbps (too much for USB Full-Speed); gs_usb fits at ~84% load</li>
+      <li>USB-C sink front end (5.1k CC pull-downs, USBLC6 ESD, 3.3V LDO); reused the team's standard CAN channel block three times</li>
+    </ul>
+    <div class="shots">
+      <figure class="one"><a href="assets/canable.webp" target="_blank"><img src="assets/canable.webp" width="723" height="1114" loading="lazy" alt="Render of the Triple CANable board"></a><figcaption>Final 4-layer layout, ~56 x 42 mm</figcaption></figure>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="d-car" aria-labelledby="t-car">
+  <div class="bar"><h2 id="t-car">Analog Obstacle-Avoiding Car</h2><button type="button" data-close>Close</button></div>
+  <div class="body">
+    <p class="meta">ECE 110, Fall 2026</p>
+    <ul>
+      <li>Fully analog, no microcontroller: ultrasonic sensors → RC filters → LM358 comparators; each sensor stops the opposite motor so the car turns away within ~60 cm</li>
+      <li>Schmitt-trigger oscillators for sensor trigger and 2.24 kHz PWM; 5.1V Zener supply</li>
+      <li>17.6 s push-button stop timer within 7% of my hand calc; bulk caps cut 9V rail noise 40%+</li>
+      <li>Laid out a 2-layer PCB version in Altium</li>
+    </ul>
+    <div class="shots">
+      <figure><a href="assets/car.webp" target="_blank"><img src="assets/car.webp" width="1179" height="1544" loading="lazy" alt="The finished car on a table"></a><figcaption>The finished car</figcaption></figure>
+      <figure><a href="assets/car-top.webp" target="_blank"><img src="assets/car-top.webp" width="1200" height="1600" loading="lazy" alt="The car and its breadboard seen from above"></a><figcaption>The breadboard from above</figcaption></figure>
+      <figure class="wide"><a href="assets/car-pwm.webp" target="_blank"><img src="assets/car-pwm.webp" width="960" height="720" loading="lazy" alt="Oscilloscope showing the motor PWM square wave"></a><figcaption>PWM speed control: 2.24 kHz, 68% duty</figcaption></figure>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="d-frc" aria-labelledby="t-frc">
+  <div class="bar"><h2 id="t-frc">FRC Team 6897</h2><button type="button" data-close>Close</button></div>
+  <div class="body">
+    <p class="meta">Programming and Electrical Captain, Jun 2025 - May 2026</p>
+    <ul>
+      <li>Designed and wired the robot's whole electrical system: CAN bus, motor controllers, custom buck-regulator PCB</li>
+      <li>Led the rewrite of the swerve-drive code: kinematics, field-oriented odometry, PID/feedforward</li>
+      <li>Added Limelight AprilTag vision for autonomous alignment</li>
+      <li>Team climbed from 98th to 65th in New Jersey</li>
+    </ul>
+    <div class="shots">
+      <figure><a href="assets/frc-robot.webp" target="_blank"><img src="assets/frc-robot.webp" width="948" height="1042" loading="lazy" alt="Team 6897 competition robot"></a><figcaption>Our competition robot</figcaption></figure>
+      <figure><a href="assets/frc-electrical.webp" target="_blank"><img src="assets/frc-electrical.webp" width="1080" height="1594" loading="lazy" alt="Robot drive base with its wiring exposed"></a><figcaption>Electrical system I designed and wired</figcaption></figure>
+      <figure><a href="assets/frc-apriltag.webp" target="_blank"><img src="assets/frc-apriltag.webp" width="1080" height="1497" loading="lazy" alt="Robot facing a printed AprilTag"></a><figcaption>Robot lined up on the tag</figcaption></figure>
+      <figure><a href="assets/frc-dashboard.webp" target="_blank"><img src="assets/frc-dashboard.webp" width="810" height="1191" loading="lazy" alt="SmartDashboard showing Has Target true and Is Aligned true"></a><figcaption>Has Target and Is Aligned: true</figcaption></figure>
+    </div>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
