@@ -5,22 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suday Kukreja | Electrical Engineer</title>
 <meta name="description" content="EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.">
+<meta name="robots" content="noindex">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0c0c0e">
-<meta property="og:title" content="Suday Kukreja | Electrical Engineer">
-<meta property="og:description" content="EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://sudaykukreja.github.io/">
-<meta property="og:image" content="https://sudaykukreja.github.io/assets/pdb-top.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0c0e'/%3E%3Cpath d='M4 22h8l8-12h8' fill='none' stroke='%23ff5147' stroke-width='3.5'/%3E%3Ccircle cx='12' cy='22' r='3.5' fill='%23ff5147'/%3E%3Ccircle cx='20' cy='10' r='3.5' fill='%23ff5147'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d1f19">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1f19'/%3E%3Cpath d='M4 22h8l8-12h8' fill='none' stroke='%2346806b' stroke-width='3.5'/%3E%3Ccircle cx='12' cy='22' r='3.5' fill='%23d8b778'/%3E%3Ccircle cx='20' cy='10' r='3.5' fill='%23d8b778'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
-
 <header class="nav">
   <a class="home" href="#top">Suday Kukreja</a>
   <nav aria-label="Main">
@@ -34,197 +29,342 @@
 
 <main id="top">
 <section class="hero">
-  <img class="art" src="assets/hero-layout.webp" width="1600" height="811" alt="" fetchpriority="high">
+  <img class="art" src="assets/hero-routing.webp" width="1880" height="1700" alt="" fetchpriority="high">
   <div class="intro">
     <h1>SUDAY KUKREJA</h1>
     <p class="role">Electrical Engineer</p>
     <p class="line">EE student at UIUC building PCB and power hardware for Illini Electric Motorsports.</p>
-    <p class="btns">
-      <a class="btn main" href="#projects">View Projects</a>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-    </p>
+    <p class="btns"><a class="btn main" href="#projects">View Projects</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a></p>
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" class="index">
   <h2>Projects</h2>
-
-  <article class="card">
-    <div class="pic render"><img src="assets/pdb-top.webp" width="1437" height="1075" alt="Top side render of the 2027 Power Distribution Board"></div>
-    <div class="txt">
-      <h3>2027 Power Distribution Board</h3>
-      <p class="meta">Illini Electric Motorsports<br>Aug 2026 - Present</p>
-      <ul>
-        <li>24V, 700W, 6-layer, 20-channel power distribution board laid out in Altium</li>
-        <li>I<sup>2</sup>t electronic fusing with a worst-case short-circuit response under 0.84 ms</li>
-        <li>Modeled turn-on into a 6000 µF load in LTspice to estimate inrush and peak MOSFET dissipation</li>
-        <li>Traced a dead channel to an unsoldered enable pin and a weak capacitor joint</li>
-      </ul>
-      <button type="button" data-open="d-pdb" aria-label="Details and photos: 2027 Power Distribution Board">Details and photos</button>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="pic render whole"><img src="assets/canable.webp" width="723" height="1114" loading="lazy" alt="Render of the Triple CANable board with USB-C at the top"></div>
-    <div class="txt">
-      <h3>Triple CANable</h3>
-      <p class="meta">Circuit Design R&amp;D, Project Lead<br>Aug - Nov 2026</p>
-      <ul>
-        <li>3-channel CAN-FD to USB-C adapter so one laptop reads all three car CAN buses</li>
-        <li>Led component selection and schematics, then laid out the full 4-layer board myself</li>
-        <li>DRC clean and sent to fab</li>
-      </ul>
-      <button type="button" data-open="d-can" aria-label="Details and photos: Triple CANable">Details and photos</button>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="pic"><img src="assets/car.webp" width="1179" height="1544" loading="lazy" alt="Analog obstacle-avoiding car with a breadboard on top and ultrasonic sensors in front" style="object-position:50% 38%"></div>
-    <div class="txt">
-      <h3>Analog Obstacle-Avoiding Car</h3>
-      <p class="meta">ECE 110<br>Fall 2026</p>
-      <ul>
-        <li>Fully analog, no microcontroller</li>
-        <li>Each ultrasonic sensor stops the opposite motor so the car turns away within ~60 cm</li>
-        <li>17.6 s push-button stop timer within 7% of my hand calc</li>
-      </ul>
-      <button type="button" data-open="d-car" aria-label="Details and photos: Analog Obstacle-Avoiding Car">Details and photos</button>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="pic"><img src="assets/frc-robot.webp" width="948" height="1042" loading="lazy" alt="Team 6897 competition robot with red bumpers" style="object-position:50% 75%"></div>
-    <div class="txt">
-      <h3>FRC Team 6897</h3>
-      <p class="meta">Programming and Electrical Captain<br>Jun 2025 - May 2026</p>
-      <ul>
-        <li>Designed and wired the robot's whole electrical system</li>
-        <li>Led the rewrite of the swerve-drive code</li>
-        <li>Team climbed from 98th to 65th in New Jersey</li>
-      </ul>
-      <button type="button" data-open="d-frc" aria-label="Details and photos: FRC Team 6897">Details and photos</button>
-    </div>
-  </article>
-
-  <article class="card plain">
-    <div>
-      <h3>Astraea Scouting App</h3>
-      <p class="meta">2025 - 2026</p>
-    </div>
-    <ul>
-      <li>Python/Flask app turning match scouting data into team rankings, comparisons and predicted alliance scores</li>
-      <li>Uses The Blue Alliance API</li>
-      <li>Still used by the team at competitions</li>
-    </ul>
-  </article>
+  <ol>
+    <li><a href="#pdb"><b>2027 Power Distribution Board</b><span>20-channel, 24V power board with electronic fusing for an electric race car</span></a></li>
+    <li><a href="#canable"><b>Triple CANable</b><span>USB-C adapter that reads three CAN buses at once</span></a></li>
+    <li><a href="#car"><b>Analog Obstacle-Avoiding Car</b><span>A car that steers around obstacles with no microcontroller</span></a></li>
+    <li><a href="#frc"><b>FRC Team 6897</b><span>Robot electrical system, swerve-drive code and AprilTag vision</span></a></li>
+    <li><a href="#more"><b>Smaller projects</b><span>CAN hub PCB, scouting app and hallway robot</span></a></li>
+  </ol>
 </section>
 
-<section id="about" class="about">
+<article id="pdb" class="band">
+  <div class="lead">
+    <a class="shot" href="assets/pdb-top.webp"><img src="assets/pdb-top.webp" width="1367" height="1053" alt="Render of the top of the 2027 Power Distribution Board, with 20 outlined channels around the microcontroller"></a>
+    <div>
+      <h2>2027 Power Distribution Board</h2>
+      <p class="meta">Illini Electric Motorsports, Aug 2026 - Present</p>
+      <p class="sum">Feeds 24V to the race car's low-voltage loads and protects each one with electronic fusing instead of blade fuses.</p>
+      <dl>
+        <dt>My role</dt><dd>Co-developed a complete 20-channel layout, worked on sections of the final board, mapped the microcontroller pins, modeled turn-on and debugged hardware</dd>
+        <dt>Board</dt><dd>6 layers, 6 x 4 in, 20 channels, 500+ parts</dd>
+        <dt>Key parts</dt><dd>STM32G474, LTC7004 gate drivers, NVMYS3D5N04C MOSFETs, INA241 amplifiers</dd>
+        <dt>Status</dt><dd>In manufacturing and validation</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>My work</h3>
+      <ul>
+        <li>Laid out a complete 20-channel version of the board with a teammate, one of several team layouts considered for the final design</li>
+        <li>On the final 6-layer board, worked on placement of the 5V analog supply, debug connector and status LEDs, and edited routing</li>
+        <li>Edited the microcontroller, connector, switching and input-sensing schematics</li>
+        <li>Mapped the STM32G474 pins in CubeMX</li>
+        <li>Modeled MOSFET turn-on into a large capacitive load in LTspice</li>
+        <li>Laid out my own version of the single-channel test board</li>
+        <li>Traced a dead channel to two bad solder joints</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Team work</h3>
+      <ul>
+        <li>The final board started from another team layout. Several of us worked on it, and teammates set the final placement</li>
+        <li>Fusing software, trip-time analysis and fault handling</li>
+        <li>Amplifier, MOSFET and gate-driver selection</li>
+        <li>Buck converter testing on last year's board, which I helped with</li>
+      </ul>
+    </div>
+  </div>
+
+  <section>
+    <h3>How one channel works</h3>
+    <p>Each channel switches its load on the 24V side. A shunt and amplifier report the load current to the microcontroller, which turns the channel off if the current is too high for too long.</p>
+    <div class="dia" tabindex="0"><svg viewBox="0 0 1000 400" role="img" aria-label="One power channel: 24 volts passes through a MOSFET and shunt to the load. The microcontroller drives the gate driver and reads current through an amplifier and filter."><defs><marker id="a-pw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pw-f"/></marker><marker id="a-sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="sg-f"/></marker></defs><path d="M150 84H258" class="pw" marker-end="url(#a-pw)"/><path d="M430 84H528" class="pw" marker-end="url(#a-pw)"/><path d="M660 84H838" class="pw" marker-end="url(#a-pw)"/><g class="bx "><rect x="0" y="50" width="150" height="68" rx="4"/><text x="75.0" y="81.0" text-anchor="middle" class="b">24V input</text><text x="75.0" y="101.0" text-anchor="middle">from the DC/DC</text></g><g class="bx hot"><rect x="260" y="50" width="170" height="68" rx="4"/><text x="345.0" y="81.0" text-anchor="middle" class="b">MOSFET</text><text x="345.0" y="101.0" text-anchor="middle">NVMYS3D5N04C</text></g><g class="bx "><rect x="530" y="50" width="130" height="68" rx="4"/><text x="595.0" y="81.0" text-anchor="middle" class="b">Shunt</text><text x="595.0" y="101.0" text-anchor="middle">8 to 140 mΩ</text></g><g class="bx "><rect x="840" y="50" width="160" height="68" rx="4"/><text x="920.0" y="81.0" text-anchor="middle" class="b">Load</text><text x="920.0" y="101.0" text-anchor="middle">one of 20</text></g><path d="M345 190V120" class="sg" marker-end="url(#a-sg)"/><path d="M595 118V188" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="260" y="190" width="170" height="68" rx="4"/><text x="345.0" y="221.0" text-anchor="middle" class="b">Gate driver</text><text x="345.0" y="241.0" text-anchor="middle">LTC7004</text></g><g class="bx "><rect x="520" y="190" width="150" height="68" rx="4"/><text x="595.0" y="221.0" text-anchor="middle" class="b">Amplifier</text><text x="595.0" y="241.0" text-anchor="middle">INA241, 10x</text></g><path d="M595 258V318" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="520" y="320" width="150" height="68" rx="4"/><text x="595.0" y="351.0" text-anchor="middle" class="b">RC filter</text><text x="595.0" y="371.0" text-anchor="middle">680 Ω, 47 nF</text></g><path d="M520 354H432" class="sg" marker-end="url(#a-sg)"/><g class="bx hot"><rect x="260" y="320" width="170" height="68" rx="4"/><text x="345.0" y="351.0" text-anchor="middle" class="b">STM32G474</text><text x="345.0" y="371.0" text-anchor="middle">turns channel on or off</text></g><path d="M345 320V260" class="sg" marker-end="url(#a-sg)"/><path d="M748 84V222" class="pw"/><g class="bx "><rect x="700" y="190" width="170" height="68" rx="4"/><text x="785.0" y="221.0" text-anchor="middle" class="b">Clamp diode</text><text x="785.0" y="241.0" text-anchor="middle">for inductive loads</text></g><text x="358" y="294">enable</text><text x="444" y="344">current</text></svg></div>
+    <p class="cap">Redrawn from the team's channel schematic. Shunt values run from 8 to 140 mΩ so small loads keep fine resolution, about 2 mA (calculated) on the lowest range.</p>
+  </section>
+
+  <section>
+    <h3>What changed from last year, and why</h3>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Decision</th><th>Last year</th><th>2027 board</th><th>Reason</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Decision">Switch</td><td data-l="Last year">TPS2HB16-Q1, protection built in</td><td data-l="2027 board">LTC7004 driver and separate MOSFET</td><td data-l="Reason">Inrush from big loads tripped the built-in protection, so some loads had to be split across two channels</td></tr>
+        <tr><td data-l="Decision">Turn-on speed</td><td data-l="Last year">Fixed by the chip</td><td data-l="2027 board">Set by a resistor and capacitor at the gate</td><td data-l="Reason">A slower ramp limits inrush into capacitive loads like the inverter</td></tr>
+        <tr><td data-l="Decision">Amplifier</td><td data-l="Last year">INA299</td><td data-l="2027 board">INA241</td><td data-l="Reason">Faster slew rate, lower error and better common-mode rejection in the same size</td></tr>
+        <tr><td data-l="Decision">Controller</td><td data-l="Last year">STM32H723</td><td data-l="2027 board">STM32G474</td><td data-l="Reason">40 analog pins instead of 28, spread over two sides of the chip for easier routing</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">These were team decisions. The tradeoffs: discrete switches take more board space, need a gate driver, and have no built-in protection, so software has to do that job. The G474 also gives up the H723's 16-bit converters.</p>
+  </section>
+
+  <section>
+    <h3>Pin mapping</h3>
+    <div class="two">
+      <div>
+        <p>I mapped the STM32G474 in CubeMX before the first design review, when the plan was 20 channels plus 5 spares. Every channel needs an enable, a fault signal and a current reading.</p>
+        <p>The map has 95 signals: 93 physical pins, shown here, and 2 internal to the chip. 31 of them use analog-to-digital converter inputs, for channel currents, battery voltage, the 24V rail, input current and temperature.</p>
+        <p class="cap">This is my October 5 draft, with two channel enables still to assign. The team's schematic was revised later.</p>
+      </div>
+      <div><div class="pins" role="img" aria-label="93 pins grouped by function"><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c1"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c2"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c3"></i><i class="c4"></i><i class="c4"></i><i class="c4"></i><i class="c4"></i><i class="c5"></i><i class="c5"></i><i class="c5"></i><i class="c5"></i><i class="c5"></i><i class="c6"></i><i class="c6"></i><i class="c6"></i><i class="c6"></i><i class="c6"></i></div><ul class="key"><li><i class="c1"></i>Fault signals <b>25</b></li><li><i class="c2"></i>Channel enables <b>23</b></li><li><i class="c3"></i>Analog inputs <b>31</b></li><li><i class="c4"></i>CAN buses <b>4</b></li><li><i class="c5"></i>Debug <b>5</b></li><li><i class="c6"></i>Clock, button, other <b>5</b></li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>The final board</h3>
+    <div class="two">
+      <div>
+        <p>The microcontroller sits between two banks of channels. Channel parts are on both sides of the board, and the output connectors are on the bottom, along both edges next to the channels.</p>
+        <p>I worked on early placement of the 5V analog supply, debug connector and status LEDs, along with routing edits. Teammates refined the placement before it was finished.</p>
+        <p class="cap">The team's design at the final design review, seen from the bottom.</p>
+      </div>
+      <a class="shot" href="assets/pdb-bottom.webp"><img src="assets/pdb-bottom.webp" width="935" height="650" loading="lazy" alt="Bottom of the final board design, with output connectors along both edges"></a>
+    </div>
+  </section>
+
+  <section>
+    <h3>Simulating turn-on</h3>
+    <div class="two">
+      <div>
+        <p>An inverter looks like a large capacitor when it is first connected. Switching 24V straight onto it would draw a large current spike.</p>
+        <p>I modeled one channel driving 6000 µF in LTspice. The gate resistor and capacitor slow the MOSFET down, so the output ramps over more than 100 ms and the charging current holds near 1 A.</p>
+        <p class="cap">Limit of this run: the model uses a 10 Ω source, so the input sags while charging. It shows the shape of the ramp, not a reliable MOSFET power figure.</p>
+      </div>
+      <div class="dia sm" tabindex="0"><svg viewBox="0 0 680 322" role="img" aria-label="Simulated turn-on: gate and output voltage ramp up over about 160 milliseconds while charging current holds near 1 amp"><text x="56" y="16">Volts</text><text x="616" y="16" text-anchor="end">Amps</text><path class="grid" d="M56 270H616"/><text x="46" y="275" text-anchor="end">0</text><path class="grid" d="M56 190H616"/><text x="46" y="195" text-anchor="end">10</text><path class="grid" d="M56 110H616"/><text x="46" y="115" text-anchor="end">20</text><path class="grid" d="M56 30H616"/><text x="46" y="35" text-anchor="end">30</text><text x="626" y="275">0</text><text x="626" y="195">0.4</text><text x="626" y="115">0.8</text><text x="626" y="35">1.2</text><text x="85" y="294" text-anchor="middle">0</text><text x="203" y="294" text-anchor="middle">40</text><text x="321" y="294" text-anchor="middle">80</text><text x="439" y="294" text-anchor="middle">120</text><text x="557" y="294" text-anchor="middle">160</text><path d="M56.0 270.0L58.3 270.0L60.5 270.0L62.7 270.0L65.0 270.0L67.2 270.0L69.5 270.0L71.7 270.0L73.9 270.0L76.2 270.0L78.4 270.0L80.7 270.0L82.9 270.0L85.1 270.0L87.4 269.7L90.1 267.9L92.4 266.4L94.6 265.0L96.9 263.6L99.1 262.2L101.3 260.8L103.6 259.5L105.8 258.1L108.1 256.8L110.3 255.6L113.1 254.0L115.4 252.7L117.6 251.5L119.8 250.3L122.1 249.1L124.3 248.0L126.6 246.8L128.8 245.7L131.0 244.5L133.3 243.4L135.5 242.4L137.8 241.3L140.0 240.2L142.2 239.2L144.5 238.1L146.7 237.1L148.9 236.0L151.2 235.0L153.4 234.0L155.7 232.9L157.9 231.9L160.1 230.8L162.4 229.8L164.6 228.8L166.9 227.7L169.1 226.7L171.3 225.7L173.6 224.6L175.8 223.6L178.1 222.6L180.3 221.5L182.5 220.5L184.8 219.5L187.0 218.4L189.3 217.4L191.5 216.4L193.7 215.4L196.0 214.3L198.2 213.3L200.5 212.3L202.7 211.3L204.9 210.3L207.8 209.0L210.1 208.0L212.3 206.9L214.5 205.9L216.8 204.9L219.0 203.9L221.3 202.8L223.5 201.8L225.7 200.8L228.0 199.8L230.2 198.7L232.5 197.7L234.7 196.6L236.9 195.6L239.1 194.6L241.4 193.6L243.6 192.5L245.8 191.5L248.1 190.5L250.3 189.4L252.6 188.4L254.8 187.4L257.0 186.4L259.3 185.3L261.5 184.3L263.8 183.3L266.0 182.3L268.2 181.2L270.5 180.2L272.7 179.2L275.0 178.2L277.2 177.2L279.4 176.2L281.7 175.1L283.9 174.1L286.2 173.1L288.7 172.0L291.0 171.0L293.2 169.9L295.5 168.9L297.7 167.9L299.9 166.9L302.8 165.7L305.0 164.6L307.3 163.6L309.5 162.6L311.8 161.6L314.0 160.6L316.2 159.6L318.5 158.6L320.7 157.6L323.0 156.6L325.2 155.5L327.4 154.5L329.7 153.5L331.9 152.5L334.1 151.5L336.4 150.5L338.6 149.5L340.9 148.4L343.1 147.4L345.3 146.4L347.6 145.4L349.8 144.4L352.1 143.4L354.3 142.4L356.5 141.4L358.8 140.4L361.0 139.4L363.3 138.4L365.5 137.4L367.7 136.4L370.0 135.4L372.2 134.4L374.5 133.4L376.7 132.4L378.9 131.4L381.2 130.5L383.4 129.5L385.7 128.5L387.9 127.5L390.1 126.5L392.4 125.5L395.3 124.3L397.5 123.3L399.8 122.3L402.0 121.3L404.2 120.3L406.5 119.3L408.7 118.3L411.0 117.3L413.2 116.3L415.4 115.3L417.7 114.3L419.9 113.3L422.0 112.4L424.4 111.4L426.6 110.4L428.8 109.4L431.1 108.4L433.3 107.4L435.6 106.4L437.8 105.5L440.0 104.5L442.3 103.5L444.5 102.6L446.8 101.6L449.0 100.6L451.2 99.7L453.5 98.8L455.7 97.8L458.0 96.9L460.2 95.9L462.4 95.0L464.7 94.1L466.9 93.2L469.2 92.3L471.4 91.4L473.6 90.5L475.9 89.6L478.1 88.7L480.4 87.8L482.6 86.9L484.8 86.0L487.1 85.2L489.3 84.3L491.6 83.4L494.4 82.4L496.6 81.5L498.9 80.6L501.1 79.8L503.4 79.0L505.6 78.1L507.8 77.3L510.1 76.4L512.3 75.6L514.6 74.8L516.8 74.0L519.1 73.1L521.3 72.3L523.6 71.5L525.8 70.7L528.1 69.9L530.3 69.1L532.5 68.3L534.8 67.5L537.0 66.7L539.3 66.0L541.5 65.2L543.7 64.4L546.0 63.7L548.2 62.9L550.5 62.2L552.7 61.5L554.9 60.7L557.2 60.0L559.4 59.3L561.7 58.6L563.9 57.9L566.1 57.2L568.4 56.5L570.6 55.8L572.9 55.1L575.1 54.4L577.3 53.7L579.6 53.1L581.8 52.4L584.1 51.7L586.3 51.1L588.5 50.4L590.8 49.8L593.0 49.2L595.3 48.5L597.5 47.9L599.7 47.3L602.0 46.7L604.2 46.1L607.1 45.3L609.4 44.7L611.6 44.1L613.8 43.5L616.0 42.9" class="l1"/><path d="M56.0 270.0L58.3 270.0L60.5 270.0L62.7 270.0L65.0 270.0L67.2 270.0L69.5 270.0L71.7 270.0L73.9 270.0L76.2 270.0L78.4 270.0L80.7 270.0L82.9 270.0L85.1 270.0L87.4 270.0L90.1 270.0L92.4 270.0L94.6 270.0L96.9 270.0L99.1 270.0L101.3 270.0L103.6 270.0L105.8 270.0L108.1 270.0L110.3 270.0L113.1 270.0L115.4 270.0L117.6 270.0L119.8 270.0L122.1 270.0L124.3 270.0L126.6 270.0L128.8 270.0L131.0 270.0L133.3 270.0L135.5 269.9L137.8 269.8L140.0 269.7L142.2 269.3L144.5 268.8L146.7 268.1L148.9 267.3L151.2 266.5L153.4 265.6L155.7 264.6L157.9 263.6L160.1 262.6L162.4 261.6L164.6 260.6L166.9 259.6L169.1 258.6L171.3 257.6L173.6 256.6L175.8 255.6L178.1 254.5L180.3 253.5L182.5 252.5L184.8 251.5L187.0 250.5L189.3 249.5L191.5 248.5L193.7 247.5L196.0 246.4L198.2 245.4L200.5 244.4L202.7 243.4L204.9 242.4L207.8 241.1L210.1 240.1L212.3 239.1L214.5 238.1L216.8 237.1L219.0 236.1L221.3 235.1L223.5 234.1L225.7 233.1L228.0 232.1L230.2 231.1L232.5 230.1L234.7 229.1L236.9 228.1L239.1 227.0L241.4 226.0L243.6 225.0L245.8 224.0L248.1 223.0L250.3 222.0L252.6 221.0L254.8 219.9L257.0 218.9L259.3 217.9L261.5 216.9L263.8 215.9L266.0 214.9L268.2 213.9L270.5 212.9L272.7 211.9L275.0 210.9L277.2 209.9L279.4 208.9L281.7 207.9L283.9 206.9L286.2 205.9L288.7 204.7L291.0 203.7L293.2 202.8L295.5 201.8L297.7 200.8L299.9 199.8L302.8 198.5L305.0 197.5L307.3 196.5L309.5 195.6L311.8 194.6L314.0 193.6L316.2 192.6L318.5 191.6L320.7 190.6L323.0 189.6L325.2 188.6L327.4 187.6L329.7 186.6L331.9 185.6L334.1 184.6L336.4 183.6L338.6 182.6L340.9 181.6L343.1 180.6L345.3 179.6L347.6 178.6L349.8 177.7L352.1 176.7L354.3 175.7L356.5 174.7L358.8 173.7L361.0 172.7L363.3 171.7L365.5 170.7L367.7 169.8L370.0 168.8L372.2 167.8L374.5 166.8L376.7 165.9L378.9 164.9L381.2 163.9L383.4 162.9L385.7 162.0L387.9 161.0L390.1 160.0L392.4 159.1L395.3 157.8L397.5 156.9L399.8 155.9L402.0 155.0L404.2 154.0L406.5 153.1L408.7 152.2L411.0 151.3L413.2 150.4L415.4 149.5L417.7 148.6L419.9 147.7L422.0 146.9L424.4 146.0L426.6 145.1L428.8 144.3L431.1 143.5L433.3 142.7L435.6 141.9L437.8 141.1L440.0 140.3L442.3 139.5L444.5 138.7L446.8 138.0L449.0 137.2L451.2 136.5L453.5 135.7L455.7 135.0L458.0 134.3L460.2 133.6L462.4 132.9L464.7 132.2L466.9 131.5L469.2 130.8L471.4 130.2L473.6 129.5L475.9 128.9L478.1 128.2L480.4 127.6L482.6 127.0L484.8 126.4L487.1 125.8L489.3 125.2L491.6 124.6L494.4 123.8L496.6 123.3L498.9 122.7L501.1 122.1L503.4 121.6L505.6 121.0L507.8 120.5L510.1 119.9L512.3 119.4L514.6 118.9L516.8 118.4L519.1 117.9L521.3 117.4L523.6 116.9L525.8 116.4L528.1 115.9L530.3 115.4L532.5 115.0L534.8 114.5L537.0 114.0L539.3 113.6L541.5 113.1L543.7 112.7L546.0 112.3L548.2 111.8L550.5 111.4L552.7 111.0L554.9 110.6L557.2 110.2L559.4 109.8L561.7 109.4L563.9 109.0L566.1 108.6L568.4 108.2L570.6 107.8L572.9 107.4L575.1 107.1L577.3 106.7L579.6 106.3L581.8 106.0L584.1 105.6L586.3 105.3L588.5 104.9L590.8 104.6L593.0 104.3L595.3 103.9L597.5 103.6L599.7 103.3L602.0 103.0L604.2 102.7L607.1 102.3L609.4 102.0L611.6 101.7L613.8 101.4L616.0 101.1" class="l2"/><path d="M56.0 270.0L58.3 270.0L60.5 270.0L62.7 270.0L65.0 270.0L67.2 270.0L69.5 270.0L71.7 270.0L73.9 270.0L76.2 270.0L78.4 270.0L80.7 270.0L82.9 270.0L85.1 270.0L87.4 270.0L90.1 270.0L92.4 270.0L94.6 270.0L96.9 270.0L99.1 270.0L101.3 270.0L103.6 270.0L105.8 270.0L108.1 270.0L110.3 270.0L113.1 270.0L115.4 270.0L117.6 270.0L119.8 270.0L122.1 270.0L124.3 270.0L126.6 269.9L128.8 269.7L131.0 269.0L133.3 266.9L134.4 264.7L135.5 260.9L136.6 255.0L137.8 246.2L138.9 234.1L140.0 219.3L141.1 202.6L141.9 190.8L142.2 185.7L143.3 169.0L144.5 153.6L145.6 139.8L146.7 127.7L147.8 117.4L148.9 108.7L150.1 101.4L151.2 95.3L152.3 90.3L153.4 86.2L154.5 82.8L155.7 80.0L156.8 77.8L159.0 74.5L161.3 72.4L163.5 71.0L165.7 70.2L168.0 69.7L170.2 69.5L172.5 69.4L174.7 69.4L176.9 69.5L179.2 69.7L181.4 69.8L183.7 70.0L185.9 70.2L188.1 70.4L190.4 70.6L192.6 70.8L194.9 71.0L197.1 71.3L199.3 71.5L201.6 71.7L203.8 71.9L206.1 72.1L208.9 72.3L211.2 72.3L213.4 72.2L215.7 72.0L217.9 71.8L220.1 71.5L222.4 71.2L224.6 70.9L226.9 70.6L229.1 70.3L231.3 70.0L233.6 69.7L235.8 69.4L238.0 69.3L240.2 69.3L242.5 69.3L244.7 69.4L247.0 69.6L249.2 69.7L251.4 69.9L253.7 70.1L255.9 70.4L258.2 70.6L260.4 70.8L262.6 71.0L264.9 71.2L267.1 71.5L269.4 71.7L271.6 71.9L273.8 72.2L276.1 72.4L278.3 72.6L280.6 72.9L282.8 73.1L285.0 73.3L287.3 73.6L289.9 73.9L292.1 74.1L294.3 74.3L296.6 74.6L298.8 74.8L301.7 75.0L303.9 75.1L306.2 75.1L308.4 74.9L310.6 74.8L312.9 74.6L315.1 74.3L317.4 74.1L319.6 73.9L321.8 73.6L324.1 73.4L326.3 73.2L328.5 73.0L330.8 72.8L333.0 72.8L335.3 72.9L337.5 73.0L339.7 73.2L342.0 73.4L344.2 73.6L346.5 73.9L348.7 74.1L350.9 74.4L353.2 74.7L355.4 74.9L357.7 75.2L359.9 75.5L362.1 75.7L364.4 76.0L366.6 76.3L368.9 76.6L371.1 76.9L373.3 77.2L375.6 77.5L377.8 77.8L380.1 78.1L382.3 78.4L384.5 78.8L386.8 79.1L389.0 79.6L391.3 80.1L393.5 80.7L396.4 81.6L398.6 82.4L400.9 83.4L403.1 84.6L405.4 86.0L407.6 87.5L409.8 89.2L412.1 90.9L414.3 92.8L416.6 94.7L418.8 96.6L421.0 98.5L423.2 100.4L425.5 102.4L427.7 104.3L430.0 106.3L432.2 108.2L434.4 110.2L436.7 112.1L438.9 114.0L441.2 115.9L443.4 117.8L445.6 119.7L447.9 121.5L450.1 123.4L452.4 125.2L454.6 127.0L456.8 128.7L459.1 130.5L461.3 132.2L463.6 133.9L465.8 135.6L468.0 137.3L470.3 139.0L472.5 140.6L474.8 142.2L477.0 143.8L479.2 145.4L481.5 147.0L483.7 148.5L486.0 150.0L488.2 151.5L490.4 153.0L493.3 154.9L495.5 156.3L497.8 157.7L500.0 159.1L502.2 160.5L504.5 161.9L506.7 163.2L509.0 164.6L511.2 165.9L513.4 167.2L515.7 168.5L517.9 169.8L520.2 171.1L522.5 172.3L524.7 173.5L526.9 174.7L529.2 175.9L531.4 177.1L533.7 178.3L535.9 179.4L538.1 180.6L540.4 181.7L542.6 182.8L544.9 183.9L547.1 185.0L549.3 186.1L551.6 187.1L553.8 188.1L556.1 189.2L558.3 190.2L560.5 191.2L562.8 192.2L565.0 193.2L567.3 194.1L569.5 195.1L571.7 196.0L574.0 197.0L576.2 197.9L578.5 198.8L580.7 199.7L582.9 200.6L585.2 201.4L587.4 202.3L589.7 203.1L591.9 204.0L594.1 204.8L596.4 205.6L598.6 206.4L600.9 207.2L603.1 208.0L606.0 209.0L608.2 209.8L610.5 210.5L612.7 211.3L615.0 212.0" class="l3"/><text x="498" y="57" text-anchor="end" class="t1">Gate voltage</text><text x="392" y="190" class="t2">Output voltage</text><text x="192" y="56" class="t3">Charging current</text><text x="336" y="316" text-anchor="middle">Milliseconds after turn-on</text></svg></div>
+    </div>
+    <div class="figs wide">
+      <figure><a class="shot pale" href="assets/pdb-ltspice-schematic.webp"><img src="assets/pdb-ltspice-schematic.webp" width="1350" height="380" loading="lazy" alt="LTspice schematic with the LTC7004 gate driver, MOSFET and 6000 microfarad load"></a><figcaption>My LTspice model. <a href="assets/pdb-ltspice-turn-on.webp">See the original LTspice plot</a></figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h3>Testing buck converter ripple on last year's board</h3>
+    <p>We swapped electrolytic output capacitors for ceramic ones and measured both at several loads. These results are from last year's board, not the 2027 board.</p>
+    <div class="charts">
+      <div><h4>5V rail: about 87% lower</h4><div class="row"><span>0.5 A</span><div><p class="bar e" style="width:74.0%"></p><em>502.5 mV</em></div><div><p class="bar c" style="width:9.9%"></p><em>67 mV</em></div></div><div class="row"><span>1 A</span><div><p class="bar e" style="width:57.4%"></p><em>390 mV</em></div><div><p class="bar c" style="width:7.1%"></p><em>48.5 mV</em></div></div><div class="row"><span>1.5 A</span><div><p class="bar e" style="width:49.1%"></p><em>333.75 mV</em></div><div><p class="bar c" style="width:6.2%"></p><em>42 mV</em></div></div><p class="cap">Both capacitors were 100 µF, so this is a like-for-like comparison.</p></div>
+      <div><h4>3.3V rail: lower, but not like for like</h4><div class="row"><span>0.5 A</span><div><p class="bar e" style="width:68.5%"></p><em>465 mV</em></div><div><p class="bar c" style="width:3.3%"></p><em>22.25 mV</em></div></div><div class="row"><span>1 A</span><div><p class="bar e" style="width:70.0%"></p><em>475 mV</em></div><div><p class="bar c" style="width:3.3%"></p><em>22.25 mV</em></div></div><div class="row"><span>1.5 A</span><div><p class="bar e" style="width:37.6%"></p><em>255.5 mV</em></div><div><p class="bar c" style="width:3.2%"></p><em>21.75 mV</em></div></div><p class="cap">The electrolytic was 82 µF and the ceramic 100 µF, so part of the drop may come from the extra capacitance.</p></div>
+    </div>
+    <p class="keyline"><span><i class="e"></i>Electrolytic</span><span><i class="c"></i>Ceramic</span></p>
+    <p class="cap">Peak-to-peak values from the team's test report. Loads above 1.5 A are left off the chart because the report lists two electrolytic readings for each. With ceramic capacitors, the 3.3V rail stayed between 21.75 and 28.5 mV up to 2.5 A.</p>
+  </section>
+
+  <section>
+    <h3>Debugging a dead channel</h3>
+    <ol class="steps">
+      <li><b>Symptom</b>One channel would not switch during board bring-up.</li>
+      <li><b>Probe</b>I checked the gate-drive and bootstrap voltages to narrow it down.</li>
+      <li><b>Cause</b>The gate driver's enable pin was not soldered, and the bootstrap capacitor had a weak joint.</li>
+      <li><b>Outcome</b>The issue was found and fixed.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h3>Electronic fusing, designed by the team</h3>
+    <div class="two">
+      <div>
+        <p>The software adds up current squared over time, so a small overload is allowed for longer than a large one. The curve was shaped to trip faster than a MINI blade fuse.</p>
+        <p>A hard short is handled separately. The team's worst-case estimate for cutting it off is under 0.84 ms:</p>
+        <dl class="time"><dt>Software check</dt><dd>0.60 ms</dd><dt>Current sensing and filter</dt><dd>0.16 ms</dd><dt>MOSFET turn-off</dt><dd>0.07 ms</dd><dt>Gate driver delay</dt><dd>under 0.001 ms</dd></dl>
+        <p class="cap">Calculated by the team for the first design review, not measured.</p>
+      </div>
+      <div class="dia sm" tabindex="0"><svg viewBox="0 0 680 318" role="img" aria-label="Time to trip against load current. The electronic fuse curve sits below the minimum opening times of a MINI blade fuse."><text x="66" y="16">Time to trip</text><path class="grid" d="M66 239H616"/><text x="56" y="244" text-anchor="end">10 ms</text><path class="grid" d="M66 161H616"/><text x="56" y="166" text-anchor="end">100 ms</text><path class="grid" d="M66 84H616"/><text x="56" y="89" text-anchor="end">1 s</text><text x="66" y="286" text-anchor="middle">1x</text><text x="176" y="286" text-anchor="middle">2x</text><text x="286" y="286" text-anchor="middle">3x</text><text x="396" y="286" text-anchor="middle">4x</text><text x="506" y="286" text-anchor="middle">5x</text><text x="616" y="286" text-anchor="middle">6x</text><path d="M70.4 40.3L74.8 64.3L79.2 78.5L83.6 88.8L88.0 96.9L92.4 103.6L96.8 109.4L101.2 114.5L105.6 119.0L110.0 123.1L114.4 126.9L118.8 130.3L123.2 133.6L127.6 136.6L132.0 139.4L136.4 142.1L140.8 144.6L145.2 147.1L149.6 149.4L154.0 151.6L158.4 153.7L162.8 155.7L167.2 157.7L171.6 159.6L176.0 161.4L180.4 163.1L184.8 164.9L189.2 166.5L193.6 168.1L198.0 169.7L202.4 171.2L206.8 172.7L211.2 174.1L215.6 175.5L220.0 176.9L224.4 178.2L228.8 179.5L233.2 180.8L237.6 182.1L242.0 183.3L246.4 184.5L250.8 185.7L255.2 186.8L259.6 188.0L264.0 189.1L268.4 190.2L272.8 191.2L277.2 192.3L281.6 193.3L286.0 194.3" class="l1"/><circle cx="104.5" cy="93.7" r="6" class="dot"/><circle cx="176.0" cy="147.8" r="6" class="dot"/><circle cx="341.0" cy="168.9" r="6" class="dot"/><circle cx="616.0" cy="201.8" r="6" class="dot"/><text x="187" y="118" class="t3">MINI blade fuse, fastest datasheet opening time</text><text x="174" y="186" text-anchor="end" class="t1">I²t curve</text><path class="cut" d="M286 30V262"/><text x="293" y="231">Above 3x: short-circuit check takes over</text><text x="341" y="310" text-anchor="middle">Load current, multiple of the channel rating</text></svg></div>
+    </div>
+  </section>
+</article>
+
+<article id="canable" class="band alt">
+  <div class="lead tall">
+    <a class="shot" href="assets/canable.webp"><img src="assets/canable.webp" width="707" height="1074" loading="lazy" alt="Render of the Triple CANable board with USB-C at the top and a DB9 connector at the bottom"></a>
+    <div>
+      <h2>Triple CANable</h2>
+      <p class="meta">Circuit Design R&amp;D, Project Lead, Aug - Nov 2026</p>
+      <p class="sum">A USB-C adapter that lets one laptop read all three of the car's CAN buses, designed to replace three single-channel boards.</p>
+      <dl>
+        <dt>My role</dt><dd>Led the project from component selection and schematics through the full board layout</dd>
+        <dt>Team</dt><dd>Teammates contributed to early schematics, final layout edits and manufacturing files</dd>
+        <dt>Board</dt><dd>4 layers, 42 x 56 mm, 46 parts</dd>
+        <dt>Key parts</dt><dd>STM32G484, three TCAN1044 transceivers</dd>
+        <dt>Status</dt><dd>Passed design rule checks, sent to fab</dd>
+      </dl>
+    </div>
+  </div>
+  <section>
+    <h3>How it works</h3>
+    <div class="dia" tabindex="0"><svg viewBox="0 0 1000 400" role="img" aria-label="Three CAN buses enter on one DB9 connector, each passes through line conditioning and a transceiver to one STM32G484, which connects to a laptop over USB-C."><defs><marker id="a-pw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pw-f"/></marker><marker id="a-sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="sg-f"/></marker></defs><path d="M112 38H150M112 46H150M300 38H340M300 46H340" class="pw"/><path d="M450 42H492" class="pw"/><g class="bx "><rect x="150" y="10" width="150" height="64" rx="4"/><text x="225.0" y="39.0" text-anchor="middle" class="b">CAN 1 line</text><text x="225.0" y="59.0" text-anchor="middle">choke, ESD, switch</text></g><g class="bx "><rect x="340" y="10" width="110" height="64" rx="4"/><text x="395.0" y="39.0" text-anchor="middle" class="b">TCAN1044</text><text x="395.0" y="59.0" text-anchor="middle">transceiver</text></g><path d="M112 130H150M112 138H150M300 130H340M300 138H340" class="pw"/><path d="M450 134H492" class="pw"/><g class="bx "><rect x="150" y="102" width="150" height="64" rx="4"/><text x="225.0" y="131.0" text-anchor="middle" class="b">CAN 2 line</text><text x="225.0" y="151.0" text-anchor="middle">choke, ESD, switch</text></g><g class="bx "><rect x="340" y="102" width="110" height="64" rx="4"/><text x="395.0" y="131.0" text-anchor="middle" class="b">TCAN1044</text><text x="395.0" y="151.0" text-anchor="middle">transceiver</text></g><path d="M112 222H150M112 230H150M300 222H340M300 230H340" class="pw"/><path d="M450 226H492" class="pw"/><g class="bx "><rect x="150" y="194" width="150" height="64" rx="4"/><text x="225.0" y="223.0" text-anchor="middle" class="b">CAN 3 line</text><text x="225.0" y="243.0" text-anchor="middle">choke, ESD, switch</text></g><g class="bx "><rect x="340" y="194" width="110" height="64" rx="4"/><text x="395.0" y="223.0" text-anchor="middle" class="b">TCAN1044</text><text x="395.0" y="243.0" text-anchor="middle">transceiver</text></g><g class="bx "><rect x="0" y="10" width="112" height="248" rx="4"/><text x="56.0" y="131.0" text-anchor="middle" class="b">DB9</text><text x="56.0" y="151.0" text-anchor="middle">all 3 buses</text></g><g class="bx hot"><rect x="492" y="10" width="140" height="248" rx="4"/><text x="562.0" y="131.0" text-anchor="middle" class="b">STM32G484</text><text x="562.0" y="151.0" text-anchor="middle">3 CAN controllers</text></g><path d="M632 134H668M778 134H808M908 134H932" class="pw"/><g class="bx "><rect x="668" y="102" width="110" height="64" rx="4"/><text x="723.0" y="131.0" text-anchor="middle" class="b">USBLC6</text><text x="723.0" y="151.0" text-anchor="middle">USB ESD</text></g><g class="bx "><rect x="808" y="102" width="100" height="64" rx="4"/><text x="858.0" y="131.0" text-anchor="middle" class="b">USB-C</text><text x="858.0" y="151.0" text-anchor="middle">5.1k on CC</text></g><g class="bx "><rect x="932" y="102" width="68" height="64" rx="4"/><text x="966.0" y="140.0" text-anchor="middle" class="b">Laptop</text></g><path d="M858 166V340H634" class="sg" marker-end="url(#a-sg)"/><path d="M562 308V260" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="492" y="308" width="140" height="64" rx="4"/><text x="562.0" y="337.0" text-anchor="middle" class="b">3.3V LDO</text><text x="562.0" y="357.0" text-anchor="middle">from USB 5V</text></g><g class="bx "><rect x="150" y="308" width="300" height="64" rx="4"/><text x="300.0" y="337.0" text-anchor="middle" class="b">14-pin STLINK-V3 header</text><text x="300.0" y="357.0" text-anchor="middle">programming, debug and serial</text></g><path d="M450 322H471V246H490" class="sg"/></svg></div>
+    <p class="cap">Redrawn from the schematic. The three CAN channels are copies of one block.</p>
+  </section>
+  <section>
+    <h3>Design decisions</h3>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Problem</th><th>Choice</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Problem">Three CAN buses over one USB link</td><td data-l="Choice">gs_usb, a binary protocol</td><td data-l="Why">At worst case, text-based SLCAN needs more than USB Full-Speed can carry. gs_usb fits.</td></tr>
+        <tr><td data-l="Problem">The adapter may sit at the end of a bus or in the middle</td><td data-l="Choice">A termination switch on each channel</td><td data-l="Why">Split termination, two 60.4 Ω resistors and a 1.2 nF capacitor, can be switched in or out</td></tr>
+        <tr><td data-l="Problem">USB-C plugs in either way up</td><td data-l="Choice">5.1k pull-down on each CC pin</td><td data-l="Why">The laptop supplies power in both orientations</td></tr>
+        <tr><td data-l="Problem">Noise and static on the CAN wires</td><td data-l="Choice">Common-mode choke and ESD diode on every channel</td><td data-l="Why">Both sit between the connector and the transceiver</td></tr>
+        <tr><td data-l="Problem">Three channels to design and check</td><td data-l="Choice">The team's standard CAN block, used three times</td><td data-l="Why">One circuit to review instead of three</td></tr>
+        <tr><td data-l="Problem">Programming and debugging</td><td data-l="Choice">14-pin STLINK-V3 header</td><td data-l="Why">One cable for flashing, debugging and a serial port</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h3>Layout</h3>
+    <p>I worked through ten layout versions. The final one wraps the three channels around the corner of the board between the controller and the DB9 connector. It passed the design rule check with zero violations.</p>
+  </section>
+</article>
+
+<article id="car" class="band">
+  <div class="lead">
+    <a class="shot" href="assets/car.webp"><img src="assets/car.webp" width="1179" height="1544" loading="lazy" alt="The finished car with a breadboard on top and ultrasonic sensors in front"></a>
+    <div>
+      <h2>Analog Obstacle-Avoiding Car</h2>
+      <p class="meta">ECE 110 final project, Fall 2026</p>
+      <p class="sum">A car that turns away from obstacles using only analog circuits. There is no microcontroller and no code.</p>
+      <dl>
+        <dt>My role</dt><dd>Designed, built and debugged the circuit, then laid it out as a PCB</dd>
+        <dt>Range</dt><dd>Turns away within ~60 cm</dd>
+        <dt>Supply</dt><dd>9V battery with a 5.1V Zener supply</dd>
+        <dt>Status</dt><dd>Built on a breadboard. The PCB version is a finished layout, not a made board.</dd>
+      </dl>
+    </div>
+  </div>
+  <section>
+    <h3>Signal path</h3>
+    <div class="dia" tabindex="0"><svg viewBox="0 0 1000 250" role="img" aria-label="Signal path of the analog car from oscillator to motors"><defs><marker id="a-pw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="pw-f"/></marker><marker id="a-sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="sg-f"/></marker></defs><g class="bx "><rect x="0" y="20" width="176" height="72" rx="4"/><text x="88.0" y="53.0" text-anchor="middle" class="b">Oscillator</text><text x="88.0" y="73.0" text-anchor="middle">40106 trigger pulses</text></g><path d="M176 56H204" class="pw" marker-end="url(#a-pw)"/><g class="bx "><rect x="206" y="20" width="176" height="72" rx="4"/><text x="294.0" y="53.0" text-anchor="middle" class="b">Two HC-SR04s</text><text x="294.0" y="73.0" text-anchor="middle">echo width = distance</text></g><path d="M382 56H410" class="pw" marker-end="url(#a-pw)"/><g class="bx "><rect x="412" y="20" width="176" height="72" rx="4"/><text x="500.0" y="53.0" text-anchor="middle" class="b">RC filters</text><text x="500.0" y="73.0" text-anchor="middle">width to voltage</text></g><path d="M588 56H616" class="pw" marker-end="url(#a-pw)"/><g class="bx hot"><rect x="618" y="20" width="176" height="72" rx="4"/><text x="706.0" y="53.0" text-anchor="middle" class="b">LM358 comparators</text><text x="706.0" y="73.0" text-anchor="middle">against a set voltage</text></g><path d="M794 56H822" class="pw" marker-end="url(#a-pw)"/><g class="bx "><rect x="824" y="20" width="176" height="72" rx="4"/><text x="912.0" y="53.0" text-anchor="middle" class="b">nMOS drive</text><text x="912.0" y="73.0" text-anchor="middle">stops opposite motor</text></g><path d="M706 168V94" class="sg" marker-end="url(#a-sg)"/><path d="M882 168V94" class="sg" marker-end="url(#a-sg)"/><path d="M960 168V94" class="sg" marker-end="url(#a-sg)"/><g class="bx "><rect x="618" y="170" width="176" height="66" rx="4"/><text x="706.0" y="200.0" text-anchor="middle" class="b">5.1V Zener supply</text><text x="706.0" y="220.0" text-anchor="middle">sets the threshold</text></g><g class="bx "><rect x="824" y="170" width="82" height="66" rx="4"/><text x="865.0" y="200.0" text-anchor="middle" class="b">PWM</text><text x="865.0" y="220.0" text-anchor="middle">2.24 kHz</text></g><g class="bx "><rect x="918" y="170" width="82" height="66" rx="4"/><text x="959.0" y="200.0" text-anchor="middle" class="b">Timer</text><text x="959.0" y="220.0" text-anchor="middle">17.6 s</text></g></svg></div>
+    <p class="cap">An ultrasonic sensor holds its echo line high for longer when an object is farther away. An RC filter turns that time into a voltage, and a comparator checks it against a set level. Each sensor stops the opposite motor, so the car turns away.</p>
+  </section>
+  <section>
+    <h3>Testing and debugging</h3>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Check">Motor PWM</td><td data-l="Result">2.24 kHz at 68% duty, on the oscilloscope</td></tr>
+        <tr><td data-l="Check">Stop timer</td><td data-l="Result">17.6 s, within 7% of my hand calculation</td></tr>
+        <tr><td data-l="Check">Reference voltage</td><td data-l="Result">Within 1% of my hand calculation</td></tr>
+        <tr><td data-l="Check">9V rail noise</td><td data-l="Result">Cut by 40%+ with bulk capacitors, which stopped the comparators from chattering</td></tr>
+        <tr><td data-l="Check">Wiring</td><td data-l="Result">Traced 8 faults</td></tr>
+      </tbody>
+    </table></div>
+    <div class="figs three">
+      <figure><a class="shot" href="assets/car-pwm.webp"><img src="assets/car-pwm.webp" width="960" height="720" loading="lazy" alt="Oscilloscope showing the motor PWM square wave"></a><figcaption>Motor PWM: 2.24 kHz, 68% duty</figcaption></figure>
+      <figure><a class="shot" href="assets/car-top.webp"><img src="assets/car-top.webp" width="1200" height="1600" loading="lazy" alt="The car and its breadboard from above"></a><figcaption>The breadboard from above</figcaption></figure>
+      <figure><a class="shot" href="assets/car-bench.webp"><img src="assets/car-bench.webp" width="1050" height="1400" loading="lazy" alt="Multimeter reading 5.146 volts next to the car's breadboard"></a><figcaption>Bench check: the meter reads 5.146 V</figcaption></figure>
+    </div>
+  </section>
+  <section>
+    <h3>From breadboard to PCB</h3>
+    <div class="two">
+      <div>
+        <p>I drew the schematic in Altium and laid out a 2-layer board, with the sensor connectors at one end and the motor drive at the other. It is fully routed and passed its design rule check.</p>
+        <p class="cap">Rendered from my Altium file. The two chips, the button and the round capacitors have no 3D model, so only their footprints show.</p>
+      </div>
+      <a class="shot" href="assets/car-pcb.webp"><img class="pcb" src="assets/car-pcb.webp" width="1023" height="1424" loading="lazy" alt="Render of the 2-layer PCB version of the car circuit"></a>
+    </div>
+  </section>
+</article>
+
+<article id="frc" class="band alt">
+  <div class="lead">
+    <a class="shot" href="assets/frc-robot.webp"><img src="assets/frc-robot.webp" width="948" height="1042" loading="lazy" alt="Team 6897 competition robot with red bumpers"></a>
+    <div>
+      <h2>FRC Team 6897</h2>
+      <p class="meta">Programming and Electrical Captain, Jun 2025 - May 2026</p>
+      <p class="sum">I designed and wired the robot's electrical system and led its software. The team climbed from 98th to 65th in New Jersey.</p>
+      <dl>
+        <dt>Electrical</dt><dd>The whole system: CAN bus, motor controllers and a custom buck-regulator PCB</dd>
+        <dt>Software</dt><dd>Led the subteam that rewrote the swerve-drive code</dd>
+        <dt>Vision</dt><dd>Added Limelight AprilTag alignment</dd>
+      </dl>
+    </div>
+  </div>
+  <section>
+    <h3>Swerve drive and vision</h3>
+    <div class="two clip">
+      <div>
+        <p>In a swerve drive, every wheel steers and drives on its own, so the code has to turn one robot motion into a speed and angle for each wheel.</p>
+        <ul>
+          <li><b>Kinematics</b> split the driver's command into wheel speeds and angles</li>
+          <li><b>Field-oriented odometry</b> tracks where the robot is and which way it faces on the field</li>
+          <li><b>PID and feedforward</b> control each wheel module</li>
+          <li><b>AprilTag alignment</b> drives from the tag's horizontal and vertical offsets until the robot reports that it is aligned</li>
+        </ul>
+      </div>
+      <figure><video controls muted playsinline preload="none" poster="assets/apriltag-poster.webp" width="540" height="960"><source src="assets/apriltag-align.mp4" type="video/mp4"></video><figcaption>Testing alignment at home with a printed AprilTag (no sound)</figcaption></figure>
+      <figure><a class="shot" href="assets/frc-electrical.webp"><img src="assets/frc-electrical.webp" width="1080" height="1594" loading="lazy" alt="Robot drive base with its wiring exposed"></a><figcaption>The electrical system I designed and wired</figcaption></figure>
+    </div>
+  </section>
+</article>
+
+<section id="more" class="band">
+  <h2>Smaller projects</h2>
+  <div class="small">
+    <article>
+      <a class="shot" href="assets/can-hub.webp"><img src="assets/can-hub.webp" width="1390" height="462" loading="lazy" alt="Render of a long CAN hub board with 14 connector outlines"></a>
+      <div><h3>CAN hub for FRC robots</h3><p class="meta">Altium, Oct 2026</p>
+      <p>A 2-layer board that joins 14 CAN connectors on one bus, including ones for the roboRIO and power hub. It passed its design rule check and has fabrication files.</p>
+      <p class="cap">Designed only, not built or tested.</p></div>
+    </article>
+    <article>
+      <a class="shot" href="assets/astraea-rankings.webp"><img src="assets/astraea-rankings.webp" width="1600" height="855" loading="lazy" alt="Scouting app team rankings table with made-up sample teams"></a>
+      <div><h3>Astraea Scouting App</h3><p class="meta">Python and Flask, 2025 - 2026</p>
+      <p>Turns Team 6897's paper match scouting into team rankings, comparisons and predicted alliance scores. Match schedules come from The Blue Alliance API. A predicted score adds up each team's average points. Still used by the team at competitions.</p>
+      <p class="cap">Screenshot of the current app with made-up sample data.</p></div>
+    </article>
+    <article class="noimg">
+      <div><h3>Hallway-navigation robot</h3><p class="meta">ESP32-C6, Arduino and C++, 2025 - 2026</p>
+      <ul><li>Built and soldered a robot that holds within 2 cm of a hallway's centerline</li><li>Combined two ultrasonic sensors with encoder-based PID control</li><li>Cut sensor polling delay from ~100 ms to ~10 ms, fast enough to correct its path at ~50 cm/s</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="band alt about">
   <img src="assets/suday.webp" width="460" height="575" loading="lazy" alt="Suday Kukreja in a suit and tie">
   <div>
     <h2>About</h2>
     <p>I'm an EE student at UIUC who wants a career in PCB and power hardware design. I spend most of my time on Illini Electric Motorsports.</p>
     <p>Before UIUC, I was programming and electrical captain of my FIRST Robotics team in New Jersey.</p>
+    <dl>
+      <dt>Degree</dt><dd>B.S. Electrical Engineering, expected May 2029</dd>
+      <dt>GPA</dt><dd>4.00</dd>
+      <dt>Seeking</dt><dd>EE internship, summer 2027</dd>
+      <dt>Certificate</dt><dd>Altium Education PCB Basic Design Course (2026)</dd>
+      <dt>Award</dt><dd>NJ Science League, AP Physics C: 9th in New Jersey</dd>
+    </dl>
   </div>
 </section>
 
-<section id="skills">
+<section id="skills" class="band">
   <h2>Skills</h2>
-  <table>
+  <table class="sk">
     <tr><th scope="row">Power &amp; Analog</th><td>buck converters, high-side MOSFET switching, gate drivers, current sensing, LTspice</td></tr>
     <tr><th scope="row">PCB Design</th><td>Altium Designer, KiCad, schematic capture, 4- and 6-layer layout, DFM/DRC</td></tr>
-    <tr><th scope="row">Embedded &amp; Protocols</th><td>STM32 (CubeMX), CAN/CAN-FD, USB-C</td></tr>
-    <tr><th scope="row">Lab &amp; Test</th><td>oscilloscope, DC electronic load, function generator, board bring-up and debugging, SMD soldering</td></tr>
+    <tr><th scope="row">Embedded &amp; Protocols</th><td>STM32 (CubeMX), ESP32 (Arduino, C++), CAN/CAN-FD, USB-C</td></tr>
+    <tr><th scope="row">Lab &amp; Test</th><td>oscilloscope, multimeter, bench power supply, DC electronic load, function generator, board bring-up and debugging, SMD soldering</td></tr>
     <tr><th scope="row">Software</th><td>Python (Flask), Java, Git</td></tr>
   </table>
 </section>
 
-<section id="contact">
+<section id="contact" class="band alt">
   <h2>Contact</h2>
   <a class="mail" href="mailto:sudaysk2@illinois.edu">sudaysk2@illinois.edu</a>
-  <p class="btns">
-    <a class="btn" href="https://www.linkedin.com/in/suday-kukreja-3a8a44379/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/SudayKukreja" target="_blank" rel="noopener">GitHub</a>
-  </p>
+  <p class="btns"><a class="btn" href="https://www.linkedin.com/in/suday-kukreja-3a8a44379/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/SudayKukreja" target="_blank" rel="noopener">GitHub</a></p>
+  <footer>© 2026 Suday Kukreja</footer>
 </section>
 </main>
 
-<footer>© 2026 Suday Kukreja</footer>
-
-<dialog id="d-pdb" aria-labelledby="t-pdb">
-  <div class="bar"><h2 id="t-pdb">2027 Power Distribution Board</h2><button type="button" data-close>Close</button></div>
-  <div class="body">
-    <p class="meta">Illini Electric Motorsports, Aug 2026 - Present</p>
-    <ul>
-      <li>24V, 700W, 6-layer, 20-channel power distribution board laid out in Altium; each channel e-fused through a discrete high-side switch with its own current sensing</li>
-      <li>I<sup>2</sup>t electronic fusing with a worst-case short-circuit response under 0.84 ms</li>
-      <li>Modeled turn-on into a 6000 µF load in LTspice (LTC7004 gate driver + NVMYS3D5N04C MOSFET) to estimate inrush and peak MOSFET dissipation, after last year's integrated switches shut off on inverter inrush</li>
-      <li>Designed and simulated the 24V-to-8V and 3.3V bucks, then scope-tested them at 0.5-2.5 A; ceramic output caps cut 3.3V ripple from ~500 mV to 22-28 mV</li>
-      <li>Brought up the board and traced a dead channel to an unsoldered gate-driver enable pin and a weak bootstrap capacitor joint</li>
-      <li>Chose the STM32G474 (40 ADC inputs for 30+ sense signals) and pin-mapped all 95 signals</li>
-    </ul>
-    <div class="shots">
-      <figure><a href="assets/pdb-top.webp" target="_blank"><img src="assets/pdb-top.webp" width="1437" height="1075" loading="lazy" alt="Top side render of the board"></a><figcaption>Top: output channels around the STM32G474</figcaption></figure>
-      <figure><a href="assets/pdb-bottom.webp" target="_blank"><img src="assets/pdb-bottom.webp" width="941" height="656" loading="lazy" alt="Bottom side render of the board"></a><figcaption>Bottom: output connectors</figcaption></figure>
-      <figure class="wide"><a href="assets/pdb-ltspice-schematic.webp" target="_blank"><img src="assets/pdb-ltspice-schematic.webp" width="1350" height="380" loading="lazy" alt="LTspice schematic of one high-side switch channel"></a><figcaption>LTspice model: LTC7004 gate driver + NVMYS3D5N04C MOSFET into 6000 µF</figcaption></figure>
-      <figure class="wide"><a href="assets/pdb-ltspice-turn-on.webp" target="_blank"><img src="assets/pdb-ltspice-turn-on.webp" width="1600" height="338" loading="lazy" alt="LTspice waveforms of channel turn-on"></a><figcaption>Turn-on: the output ramps slowly, limiting inrush and MOSFET power</figcaption></figure>
-    </div>
-  </div>
-</dialog>
-
-<dialog id="d-can" aria-labelledby="t-can">
-  <div class="bar"><h2 id="t-can">Triple CANable</h2><button type="button" data-close>Close</button></div>
-  <div class="body">
-    <p class="meta">Circuit Design R&amp;D, Project Lead, Aug - Nov 2026</p>
-    <ul>
-      <li>3-channel CAN-FD to USB-C adapter (STM32G484, 3x TCAN1044) so one laptop reads all three car CAN buses, replacing three single-channel boards</li>
-      <li>Led component selection and schematics, then laid out the full 4-layer, ~56 x 42 mm board myself; DRC clean and sent to fab</li>
-      <li>Bandwidth math: SLCAN needs ~11.3 Mbps (too much for USB Full-Speed); gs_usb fits at ~84% load</li>
-      <li>USB-C sink front end (5.1k CC pull-downs, USBLC6 ESD, 3.3V LDO); reused the team's standard CAN channel block three times</li>
-    </ul>
-    <div class="shots">
-      <figure class="one"><a href="assets/canable.webp" target="_blank"><img src="assets/canable.webp" width="723" height="1114" loading="lazy" alt="Render of the Triple CANable board"></a><figcaption>Final 4-layer layout, ~56 x 42 mm</figcaption></figure>
-    </div>
-  </div>
-</dialog>
-
-<dialog id="d-car" aria-labelledby="t-car">
-  <div class="bar"><h2 id="t-car">Analog Obstacle-Avoiding Car</h2><button type="button" data-close>Close</button></div>
-  <div class="body">
-    <p class="meta">ECE 110, Fall 2026</p>
-    <ul>
-      <li>Fully analog, no microcontroller: ultrasonic sensors → RC filters → LM358 comparators; each sensor stops the opposite motor so the car turns away within ~60 cm</li>
-      <li>Schmitt-trigger oscillators for sensor trigger and 2.24 kHz PWM; 5.1V Zener supply</li>
-      <li>17.6 s push-button stop timer within 7% of my hand calc; bulk caps cut 9V rail noise 40%+</li>
-      <li>Laid out a 2-layer PCB version in Altium</li>
-    </ul>
-    <div class="shots">
-      <figure><a href="assets/car.webp" target="_blank"><img src="assets/car.webp" width="1179" height="1544" loading="lazy" alt="The finished car on a table"></a><figcaption>The finished car</figcaption></figure>
-      <figure><a href="assets/car-top.webp" target="_blank"><img src="assets/car-top.webp" width="1200" height="1600" loading="lazy" alt="The car and its breadboard seen from above"></a><figcaption>The breadboard from above</figcaption></figure>
-      <figure class="wide"><a href="assets/car-pwm.webp" target="_blank"><img src="assets/car-pwm.webp" width="960" height="720" loading="lazy" alt="Oscilloscope showing the motor PWM square wave"></a><figcaption>PWM speed control: 2.24 kHz, 68% duty</figcaption></figure>
-    </div>
-  </div>
-</dialog>
-
-<dialog id="d-frc" aria-labelledby="t-frc">
-  <div class="bar"><h2 id="t-frc">FRC Team 6897</h2><button type="button" data-close>Close</button></div>
-  <div class="body">
-    <p class="meta">Programming and Electrical Captain, Jun 2025 - May 2026</p>
-    <ul>
-      <li>Designed and wired the robot's whole electrical system: CAN bus, motor controllers, custom buck-regulator PCB</li>
-      <li>Led the rewrite of the swerve-drive code: kinematics, field-oriented odometry, PID/feedforward</li>
-      <li>Added Limelight AprilTag vision for autonomous alignment</li>
-      <li>Team climbed from 98th to 65th in New Jersey</li>
-    </ul>
-    <div class="shots">
-      <figure><a href="assets/frc-robot.webp" target="_blank"><img src="assets/frc-robot.webp" width="948" height="1042" loading="lazy" alt="Team 6897 competition robot"></a><figcaption>Our competition robot</figcaption></figure>
-      <figure><a href="assets/frc-electrical.webp" target="_blank"><img src="assets/frc-electrical.webp" width="1080" height="1594" loading="lazy" alt="Robot drive base with its wiring exposed"></a><figcaption>Electrical system I designed and wired</figcaption></figure>
-      <figure><a href="assets/frc-apriltag.webp" target="_blank"><img src="assets/frc-apriltag.webp" width="1080" height="1497" loading="lazy" alt="Robot facing a printed AprilTag"></a><figcaption>Robot lined up on the tag</figcaption></figure>
-      <figure><a href="assets/frc-dashboard.webp" target="_blank"><img src="assets/frc-dashboard.webp" width="810" height="1191" loading="lazy" alt="SmartDashboard showing Has Target true and Is Aligned true"></a><figcaption>Has Target and Is Aligned: true</figcaption></figure>
-    </div>
-  </div>
-</dialog>
-
+<dialog id="zoom" aria-label="Enlarged image"><button type="button">Close</button><img alt=""></dialog>
 <script src="script.js"></script>
 </body>
 </html>
